@@ -1,0 +1,81 @@
+displayName: "Skyllia"
+
+layout:
+  - '####`info`####'
+  - '####`back`####'
+  - '#`bank`##`member`##`challenge`#'
+  - '#########'
+  - '#`chat`##`warp`##`setting`#'
+  - '#########'
+
+'#':
+  material: "WHITE_STAINED_GLASS_PANE"
+  name: "Skyllia"
+  lore:
+    - "Skyllia"
+
+'info':
+  material: "OAK_SIGN"
+  name: "我的空岛"
+  lore:
+    - ""
+    - "点击空岛信息"
+  command:
+    - "[info]"
+    - "[close]"
+'back':
+  material: "RED_BED"
+  name: "返回岛屿"
+  lore:
+    - "点击返回岛屿"
+  command:
+    - "[back]"
+    - "[close]"
+'bank':
+  material: "IRON_DOOR"
+  name: "银行"
+  lore:
+    - "点击打开银行"
+  command:
+    - "[bank]"
+    - "[close]"
+'member':
+  material: "BOOK"
+  name: "成员"
+  lore:
+    - "点击查看成员"
+  command:
+    - "[member]"
+    - "[close]"
+'challenge':
+  material: "DIAMOND_SWORD"
+  name: "挑战"
+  lore:
+    - "点击开始挑战"
+  command:
+    - "[challenge]"
+    - "[close]"
+'chat':
+  material: "FEATHER"
+  name: "聊天"
+  lore:
+    - "点击打开聊天"
+  command:
+    - "[chat]"
+    - "[close]"
+'warp':
+  material: "ENDER_PEARL"
+  name: "传送"
+  lore:
+    - "点击打开传送"
+  command:
+    - "[warp]"
+    - "[close]"
+'setting':
+  material: "REDSTONE"
+  name: "设置"
+  lore:
+    - "点击打开设置"
+  command:
+    - "[setting]"
+    - "[close]"

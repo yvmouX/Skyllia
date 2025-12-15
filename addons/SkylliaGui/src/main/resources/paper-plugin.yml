@@ -1,0 +1,13 @@
+name: SkylliaGui
+version: '1.1'
+main: fr.euphyllia.skylliaGui.SkylliaGui
+loader: fr.euphyllia.skylliaGui.SkylliaGuiLoader
+api-version: 1.20.1
+folia-supported: true
+
+dependencies:
+  server:
+    Skyllia:
+      load: BEFORE
+      required: true
+      join-classpath: true
