@@ -22,6 +22,7 @@ include("addons:InsightsSkyllia")
 include("addons:SkylliaChat")
 include("addons:SkylliaBank")
 include("addons:SkylliaChallenge")
+include("addons:SkylliaGui")
 // Hook
 include("hook:worldedit")
 include("hook:fastasyncworldedit")

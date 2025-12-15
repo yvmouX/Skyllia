@@ -8,6 +8,7 @@ import fr.euphyllia.skylliachallenge.requirement.*;
 import fr.euphyllia.skylliachallenge.reward.BankReward;
 import fr.euphyllia.skylliachallenge.reward.CommandReward;
 import fr.euphyllia.skylliachallenge.reward.ItemReward;
+import fr.euphyllia.skylliachallenge.reward.EcoReward;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Bukkit;
@@ -260,6 +261,9 @@ public final class ChallengeYamlLoader {
                 } else if (head.startsWith("BANK:") && hasSkylliaBank) {
                     double amount = Double.parseDouble(head.substring("BANK:".length()).trim());
                     list.add(new BankReward(amount));
+                } else if (head.startsWith("ECO:") && hasVault) {
+                    double amount = Double.parseDouble(head.substring("ECO:".length()).trim());
+                    list.add(new EcoReward(amount));
                 }
             } catch (Exception ignored) {
             }
